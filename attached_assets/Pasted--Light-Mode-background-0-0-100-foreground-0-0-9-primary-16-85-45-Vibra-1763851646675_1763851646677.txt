@@ -1,0 +1,218 @@
+/* Light Mode */
+--background: 0 0% 100%;
+--foreground: 0 0% 9%;
+--primary: 16 85% 45%;  /* Vibrant orange/coral */
+--primary-foreground: 0 0% 98%;
+--secondary: 16 6% 90%;
+--card: 0 0% 98%;
+--border: 0 0% 91%;
+--muted: 16 8% 92%;
+--muted-foreground: 0 0% 40%;
+--accent: 16 10% 90%;
+/* Dark Mode */
+--background: 0 0% 7%;
+--foreground: 0 0% 95%;
+--primary: 16 85% 48%;
+--card: 0 0% 9%;
+--border: 0 0% 16%;
+Typography
+Sans-serif: Inter (body text)
+Display: Montserrat (headings, hero text)
+Font Weights: Regular 400, Medium 500, SemiBold 600, Bold 700, ExtraBold 800
+Spacing & Layout
+Section padding: py-20 (desktop) / py-12 (mobile)
+Container max-width: max-w-7xl
+Card padding: p-6
+Element spacing: gap-8 (desktop) / gap-6 (mobile)
+Border radius: rounded-lg for cards, rounded-md for buttons
+Smooth scrolling enabled: scroll-smooth on html element
+Page Structure & Sections
+1. Hero Section
+Full-width background image (gym/workout scene)
+Dark gradient overlay for text readability
+Centered content with:
+Large heading: "Transform Your Body, Elevate Your Life"
+Subheading: "Certified fitness coach helping you achieve the body and mindset you deserve"
+Two CTAs: "View Programs" (primary orange button) + "Get Started" (outline button)
+Social media icons row (Instagram, YouTube, TikTok) - horizontally centered
+Height: min-h-[90vh] (desktop) / min-h-[70vh] (mobile)
+Background: bg-cover bg-center with overlay
+2. About Me Section
+Background: bg-background
+Two-column layout: Text (left) / Image (right) on desktop, stacked on mobile
+Portrait/action photo with rounded corners (rounded-lg)
+Bio text:
+Paragraph 1: Introduction (Alex Morgan, 8 years experience, transformation story)
+Paragraph 2: Philosophy (fitness as lifestyle, confidence building)
+Certification badges in 2x2 grid:
+"Certified Personal Trainer"
+"Nutrition Specialist"
+"Strength & Conditioning Coach"
+"Yoga Instructor"
+Each badge: Border card with icon, centered text, hover effect
+3. Programs/Services Section
+Background: bg-card
+
+Title: "Programs & Services"
+
+Subtitle: "Choose from our range of personalized programs..."
+
+Grid: 4 columns (desktop) / 2 (tablet) / 1 (mobile)
+
+4 Program Cards:
+
+Home Workout Plans
+
+Icon: Dumbbell
+Description: "No gym? No problem! Effective bodyweight and minimal equipment routines you can do anywhere"
+Image: Home workout scene
+Gym Workout Plans
+
+Icon: Building
+Description: "Structured strength training programs designed to maximize muscle growth and athletic performance"
+Image: Gym training scene
+Diet Plans
+
+Icon: Apple
+Description: "Personalized nutrition strategies tailored to your goals, lifestyle, and dietary preferences"
+Image: Healthy meal prep
+30-Day Challenge
+
+Icon: Trophy
+Description: "Transform your habits in just one month with this intensive, results-driven fitness challenge"
+Image: Challenge/motivation scene
+Each card includes:
+
+3:2 aspect ratio image (h-48)
+Icon badge in top-left corner (primary background)
+Title + description
+Hover effect: hover:-translate-y-2 with transition
+Image zoom on hover: group-hover:scale-105
+4. Client Transformations Section
+Background: bg-background
+
+Title: "Client Success Stories"
+
+Subtitle: "Real results from real people..."
+
+Interactive before/after slider component
+
+4 transformation showcases:
+
+Sarah M. - Lost 35 lbs in 4 months
+Mike T. - Gained 20 lbs of muscle in 6 months
+Jessica L. - Lost 28 lbs in 3 months
+David R. - Complete body transformation in 8 months
+
+Slider features:
+
+Before photo on left, After photo on right
+Draggable divider to reveal transformation
+Client name + results displayed below
+Testimonial quote
+Navigation arrows to switch between transformations
+Indicator dots showing current transformation
+5. Blog/Tips Section
+Background: bg-card
+
+Title: "Fitness Tips & Blog"
+
+Subtitle: "Expert advice and insights..."
+
+Grid: 3 columns (desktop) / 2 (tablet) / 1 (mobile)
+
+4 Blog Articles:
+
+"Top 10 Exercises for a Full-Body Workout" (Category: Training)
+"Nutrition 101: Fueling Your Fitness" (Category: Nutrition)
+"The Importance of Rest & Recovery" (Category: Wellness)
+"Strength Training for Beginners" (Category: Training)
+Each blog card:
+
+Featured image (h-48)
+Category badge (top-left, primary color)
+Title (1.5rem, bold)
+Excerpt (2-3 lines, muted color)
+"Read More" button
+Click opens full article in Dialog/Modal
+Hover effect: card lift + shadow increase
+Modal content includes:
+
+Full article text (formatted with headings, lists, paragraphs)
+Close button (X) in top-right
+Scrollable content area
+6. Brand Collaborations Section
+Background: bg-background
+Title: "Brand Collaborations"
+Subtitle: "Proud to partner with leading fitness and wellness brands"
+Row of brand names (text-based, not logos):
+Nike
+Adidas
+MyProtein
+GymShark
+Fitbit
+Styling: Large font, grayscale by default, full color on section hover
+Centered horizontal layout with even spacing
+7. Contact Section
+Background: Vibrant gradient (primary color tones)
+Centered content
+Heading: "Ready to Start Your Fitness Journey?"
+Subheading: "Get in touch and let's make it happen"
+Display-only contact info:
+Email: alex@fitnesscoach.com (with Mail icon)
+Phone: +1 (234) 567-890 (with Phone icon)
+Social media icons (larger size):
+Instagram
+YouTube
+TikTok
+All icons clickable (open in new tab)
+No contact form (display only)
+8. Footer
+Background: bg-background with top border
+Centered text
+Copyright: "© 2024 Alex Morgan Fitness. All rights reserved."
+Minimal padding (py-8)
+Interactive Features
+Mobile Navigation
+
+Hamburger menu icon (Menu from Lucide)
+Sheet component slides in from right
+Navigation links to each section (smooth scroll)
+Close button (X) in sheet
+Backdrop overlay when open
+Smooth Scrolling
+
+Anchor links scroll to sections smoothly
+scroll-smooth class on html element
+Blog Modal/Dialog
+
+Full article content displayed
+Scrollable area for long articles
+Close button (X) in top-right
+Backdrop click to close
+Transformation Slider
+
+Interactive before/after divider
+Draggable to reveal transformation
+Arrow navigation between clients
+Dot indicators for current slide
+Hover Effects
+
+Cards: -translate-y-2 (lift effect)
+Images: scale-105 zoom
+Buttons: Brightness/opacity adjustment
+Social icons: scale-110
+Fade-in Animations
+
+Sections fade in on scroll
+.fade-in-section class with intersection observer
+Smooth opacity and translateY transitions
+Component Architecture
+Use shadcn/ui components:
+
+Button - All CTAs and navigation
+Card - Program cards, blog cards, certification badges
+Dialog - Blog article modals
+Sheet - Mobile navigation sidebar
+Badge - Category tags, certification labels
+Custom slider component for transformations
