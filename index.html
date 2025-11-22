@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan Fitness - Transform Your Body, Elevate Your Life</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">Alex Morgan Fitness</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i data-lucide="menu"></i>
+                </button>
+                <div class="nav-links desktop-nav">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#programs">Programs</a>
+                    <a href="#transformations">Transformations</a>
+                    <a href="#blog">Blog</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-sheet" id="mobileSheet">
+        <div class="sheet-backdrop" id="sheetBackdrop"></div>
+        <div class="sheet-content">
+            <button class="sheet-close" id="sheetClose" aria-label="Close menu">
+                <i data-lucide="x"></i>
+            </button>
+            <nav class="mobile-nav-links">
+                <a href="#home" class="mobile-nav-link">Home</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#programs" class="mobile-nav-link">Programs</a>
+                <a href="#transformations" class="mobile-nav-link">Transformations</a>
+                <a href="#blog" class="mobile-nav-link">Blog</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Body, Elevate Your Life</h1>
+            <p class="hero-subtitle">Certified fitness coach helping you achieve the body and mindset you deserve</p>
+            <div class="hero-buttons">
+                <a href="#programs" class="btn btn-primary">View Programs</a>
+                <a href="#contact" class="btn btn-outline">Get Started</a>
+            </div>
+            <div class="social-icons">
+                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                    <i data-lucide="instagram"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                    <i data-lucide="youtube"></i>
+                </a>
+                <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+                    <i data-lucide="video"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section fade-in-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="about-paragraph">
+                        Hi, I'm Alex Morgan, and I've dedicated the last 8 years to helping people transform their bodies and their lives. My own fitness journey began after struggling with low confidence and poor health. Through dedication and the right guidance, I discovered that fitness isn't just about looking good—it's about feeling unstoppable.
+                    </p>
+                    <p class="about-paragraph">
+                        My philosophy is simple: fitness should be a lifestyle, not a punishment. I believe in building sustainable habits that boost your confidence, energy, and overall quality of life. Whether you're just starting out or looking to break through a plateau, I'm here to guide you every step of the way.
+                    </p>
+                    <div class="certifications-grid">
+                        <div class="cert-card">
+                            <i data-lucide="award"></i>
+                            <p>Certified Personal Trainer</p>
+                        </div>
+                        <div class="cert-card">
+                            <i data-lucide="apple"></i>
+                            <p>Nutrition Specialist</p>
+                        </div>
+                        <div class="cert-card">
+                            <i data-lucide="dumbbell"></i>
+                            <p>Strength & Conditioning Coach</p>
+                        </div>
+                        <div class="cert-card">
+                            <i data-lucide="heart"></i>
+                            <p>Yoga Instructor</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/about-photo.jpg" alt="Alex Morgan - Personal Trainer">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="programs-section fade-in-section">
+        <div class="container">
+            <h2 class="section-title text-center">Programs & Services</h2>
+            <p class="section-subtitle text-center">Choose from our range of personalized programs designed to fit your lifestyle and goals</p>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-image-wrapper">
+                        <img src="images/home-workout.jpg" alt="Home Workout Plans">
+                        <div class="program-icon">
+                            <i data-lucide="dumbbell"></i>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">Home Workout Plans</h3>
+                        <p class="program-description">No gym? No problem! Effective bodyweight and minimal equipment routines you can do anywhere</p>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image-wrapper">
+                        <img src="images/gym-workout.jpg" alt="Gym Workout Plans">
+                        <div class="program-icon">
+                            <i data-lucide="building"></i>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">Gym Workout Plans</h3>
+                        <p class="program-description">Structured strength training programs designed to maximize muscle growth and athletic performance</p>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image-wrapper">
+                        <img src="images/diet-plans.jpg" alt="Diet Plans">
+                        <div class="program-icon">
+                            <i data-lucide="apple"></i>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">Diet Plans</h3>
+                        <p class="program-description">Personalized nutrition strategies tailored to your goals, lifestyle, and dietary preferences</p>
+                    </div>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-image-wrapper">
+                        <img src="images/challenge.jpg" alt="30-Day Challenge">
+                        <div class="program-icon">
+                            <i data-lucide="trophy"></i>
+                        </div>
+                    </div>
+                    <div class="program-content">
+                        <h3 class="program-title">30-Day Challenge</h3>
+                        <p class="program-description">Transform your habits in just one month with this intensive, results-driven fitness challenge</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="transformations" class="transformations-section fade-in-section">
+        <div class="container">
+            <h2 class="section-title text-center">Client Success Stories</h2>
+            <p class="section-subtitle text-center">Real results from real people who committed to their transformation journey</p>
+            
+            <div class="transformation-slider">
+                <div class="slider-container" id="transformationSlider">
+                    <div class="before-after-container">
+                        <div class="before-after-slider">
+                            <div class="before-image">
+                                <img src="images/transformation-1-before.jpg" alt="Before transformation" id="beforeImage">
+                            </div>
+                            <div class="after-image">
+                                <img src="images/transformation-1-after.jpg" alt="After transformation" id="afterImage">
+                            </div>
+                            <div class="slider-divider" id="sliderDivider">
+                                <div class="slider-handle"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-info">
+                    <h3 class="client-name" id="clientName">Sarah M.</h3>
+                    <p class="client-result" id="clientResult">Lost 35 lbs in 4 months</p>
+                    <p class="client-testimonial" id="clientTestimonial">
+                        "Working with Alex has been life-changing! Not only did I lose weight, but I gained confidence and energy I never knew I had. The personalized approach made all the difference."
+                    </p>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-arrow" id="prevSlide" aria-label="Previous transformation">
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+                    <div class="slider-dots" id="sliderDots">
+                        <button class="dot active" data-index="0"></button>
+                        <button class="dot" data-index="1"></button>
+                        <button class="dot" data-index="2"></button>
+                        <button class="dot" data-index="3"></button>
+                    </div>
+                    <button class="slider-arrow" id="nextSlide" aria-label="Next transformation">
+                        <i data-lucide="chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="blog-section fade-in-section">
+        <div class="container">
+            <h2 class="section-title text-center">Fitness Tips & Blog</h2>
+            <p class="section-subtitle text-center">Expert advice and insights to help you on your fitness journey</p>
+            <div class="blog-grid">
+                <article class="blog-card" data-article="0">
+                    <div class="blog-image-wrapper">
+                        <img src="images/blog-1.jpg" alt="Full-Body Workout">
+                        <span class="blog-category">Training</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">Top 10 Exercises for a Full-Body Workout</h3>
+                        <p class="blog-excerpt">Discover the most effective exercises that target multiple muscle groups and deliver maximum results in minimum time.</p>
+                        <button class="btn btn-text">Read More →</button>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-article="1">
+                    <div class="blog-image-wrapper">
+                        <img src="images/blog-2.jpg" alt="Nutrition Basics">
+                        <span class="blog-category">Nutrition</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">Nutrition 101: Fueling Your Fitness</h3>
+                        <p class="blog-excerpt">Learn the fundamentals of nutrition and how to create a diet plan that supports your fitness goals and lifestyle.</p>
+                        <button class="btn btn-text">Read More →</button>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-article="2">
+                    <div class="blog-image-wrapper">
+                        <img src="images/blog-3.jpg" alt="Rest and Recovery">
+                        <span class="blog-category">Wellness</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">The Importance of Rest & Recovery</h3>
+                        <p class="blog-excerpt">Why rest days are just as important as training days, and how to optimize your recovery for better performance.</p>
+                        <button class="btn btn-text">Read More →</button>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-article="3">
+                    <div class="blog-image-wrapper">
+                        <img src="images/blog-4.jpg" alt="Strength Training">
+                        <span class="blog-category">Training</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">Strength Training for Beginners</h3>
+                        <p class="blog-excerpt">A comprehensive guide to getting started with strength training, including proper form, progression, and safety tips.</p>
+                        <button class="btn btn-text">Read More →</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="brands" class="brands-section fade-in-section">
+        <div class="container">
+            <h2 class="section-title text-center">Brand Collaborations</h2>
+            <p class="section-subtitle text-center">Proud to partner with leading fitness and wellness brands</p>
+            <div class="brands-row">
+                <span class="brand-name">Nike</span>
+                <span class="brand-name">Adidas</span>
+                <span class="brand-name">MyProtein</span>
+                <span class="brand-name">GymShark</span>
+                <span class="brand-name">Fitbit</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section fade-in-section">
+        <div class="contact-content">
+            <h2 class="contact-title">Ready to Start Your Fitness Journey?</h2>
+            <p class="contact-subtitle">Get in touch and let's make it happen</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i data-lucide="mail"></i>
+                    <a href="mailto:alex@fitnesscoach.com">alex@fitnesscoach.com</a>
+                </div>
+                <div class="contact-item">
+                    <i data-lucide="phone"></i>
+                    <a href="tel:+12345678900">+1 (234) 567-890</a>
+                </div>
+            </div>
+            <div class="contact-social">
+                <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                    <i data-lucide="instagram"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">
+                    <i data-lucide="youtube"></i>
+                </a>
+                <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok">
+                    <i data-lucide="video"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Alex Morgan Fitness. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="blogModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
