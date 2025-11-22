@@ -14,13 +14,6 @@ const transformations = [
         afterImage: "images/transformation-2-after.jpg"
     },
     {
-        name: "Jessica L.",
-        result: "Lost 28 lbs in 3 months",
-        testimonial: "The combination of personalized workouts and nutrition guidance helped me achieve results I never thought possible. I feel stronger and more confident than ever!",
-        beforeImage: "images/transformation-3-before.jpg",
-        afterImage: "images/transformation-3-after.jpg"
-    },
-    {
         name: "David R.",
         result: "Complete body transformation in 8 months",
         testimonial: "Alex didn't just help me transform my body - he helped me transform my entire lifestyle. The sustainable habits I've built will last a lifetime.",
