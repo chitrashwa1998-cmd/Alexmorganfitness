@@ -471,10 +471,16 @@ h1, h2, h3, h4, h5, h6 {
     background-color: var(--muted);
 }
 
+.transformation-image-box {
+    height: 500px;
+}
+
 .transformation-image-box img {
     width: 100%;
-    height: auto;
+    height: 100%;
     display: block;
+    object-fit: cover;
+    object-position: center bottom;
 }
 
 .transformation-label {
@@ -961,5 +967,14 @@ h1, h2, h3, h4, h5, h6 {
 
     .brand-name {
         font-size: 1.5rem;
+    }
+
+    .transformation-images-container {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .transformation-image-box {
+        height: 400px;
     }
 }
