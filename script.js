@@ -249,8 +249,6 @@ function initTransformationSlider() {
     const prevButton = document.getElementById('prevSlide');
     const nextButton = document.getElementById('nextSlide');
     const dots = document.querySelectorAll('.dot');
-    const sliderDivider = document.getElementById('sliderDivider');
-    const afterImage = document.querySelector('.after-image');
 
     prevButton.addEventListener('click', () => {
         currentTransformation = (currentTransformation - 1 + transformations.length) % transformations.length;
@@ -268,46 +266,6 @@ function initTransformationSlider() {
             updateTransformation();
         });
     });
-
-    let isDragging = false;
-
-    sliderDivider.addEventListener('mousedown', startDragging);
-    sliderDivider.addEventListener('touchstart', startDragging);
-
-    function startDragging(e) {
-        isDragging = true;
-        e.preventDefault();
-    }
-
-    document.addEventListener('mousemove', drag);
-    document.addEventListener('touchmove', drag);
-
-    document.addEventListener('mouseup', stopDragging);
-    document.addEventListener('touchend', stopDragging);
-
-    function drag(e) {
-        if (!isDragging) return;
-
-        const container = document.querySelector('.before-after-container');
-        const rect = container.getBoundingClientRect();
-        const x = (e.type.includes('touch') ? e.touches[0].clientX : e.clientX) - rect.left;
-        const percentage = (x / rect.width) * 100;
-
-        sliderPosition = Math.max(0, Math.min(100, percentage));
-        updateSliderPosition();
-    }
-
-    function stopDragging() {
-        isDragging = false;
-    }
-
-    function updateSliderPosition() {
-        const sliderDivider = document.getElementById('sliderDivider');
-        const sliderContainer = document.querySelector('.before-after-slider');
-
-        sliderDivider.style.left = `${sliderPosition}%`;
-        sliderContainer.style.setProperty('--slider-position', `${sliderPosition}%`);
-    }
 
     updateTransformation();
 }
