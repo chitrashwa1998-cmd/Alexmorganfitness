@@ -469,7 +469,6 @@ h1, h2, h3, h4, h5, h6 {
 .before-after-container {
     position: relative;
     width: 100%;
-    aspect-ratio: 3 / 2;
     border-radius: 0.75rem;
     overflow: hidden;
     background-color: var(--muted);
@@ -478,7 +477,6 @@ h1, h2, h3, h4, h5, h6 {
 .before-after-slider {
     position: relative;
     width: 100%;
-    height: 100%;
     --slider-position: 50%;
 }
 
@@ -488,18 +486,21 @@ h1, h2, h3, h4, h5, h6 {
     top: 0;
     left: 0;
     width: 100%;
-    height: 100%;
+}
+
+.before-image {
+    position: relative;
 }
 
 .before-image img,
 .after-image img {
     width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
+    height: auto;
     display: block;
-    max-width: 100%;
-    max-height: 100%;
+}
+
+.after-image {
+    height: 100%;
 }
 
 .after-image {
@@ -1002,9 +1003,5 @@ h1, h2, h3, h4, h5, h6 {
 
     .brand-name {
         font-size: 1.5rem;
-    }
-
-    .before-after-container {
-        aspect-ratio: 4 / 3;
     }
 }
