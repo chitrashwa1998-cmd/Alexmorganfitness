@@ -310,10 +310,10 @@ function initTransformationSlider() {
 
     function updateSliderPosition() {
         const sliderDivider = document.getElementById('sliderDivider');
-        const afterImage = document.querySelector('.after-image');
+        const sliderContainer = document.querySelector('.before-after-slider');
 
         sliderDivider.style.left = `${sliderPosition}%`;
-        afterImage.style.clipPath = `inset(0 0 0 ${sliderPosition}%)`;
+        sliderContainer.style.setProperty('--slider-position', `${sliderPosition}%`);
     }
 
     updateTransformation();

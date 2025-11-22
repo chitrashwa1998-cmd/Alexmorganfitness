@@ -469,6 +469,7 @@ h1, h2, h3, h4, h5, h6 {
     position: relative;
     width: 100%;
     height: 100%;
+    --slider-position: 50%;
 }
 
 .before-image,
@@ -488,7 +489,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .after-image {
-    clip-path: inset(0 0 0 50%);
+    clip-path: inset(0 0 0 var(--slider-position));
 }
 
 .slider-divider {
