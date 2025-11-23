@@ -277,7 +277,7 @@ h1, h2, h3, h4, h5, h6 {
     justify-content: center;
 }
 
-.social-icons a {
+.social-icons .social-icon {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -289,7 +289,7 @@ h1, h2, h3, h4, h5, h6 {
     transition: all 0.3s ease;
 }
 
-.social-icons a:hover {
+.social-icons .social-icon:hover {
     background-color: var(--primary);
     transform: scale(1.1);
 }
@@ -730,7 +730,7 @@ h1, h2, h3, h4, h5, h6 {
     justify-content: center;
 }
 
-.contact-social a {
+.contact-social .social-icon {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -742,12 +742,12 @@ h1, h2, h3, h4, h5, h6 {
     transition: all 0.3s ease;
 }
 
-.contact-social a:hover {
+.contact-social .social-icon:hover {
     background-color: white;
     transform: scale(1.1);
 }
 
-.contact-social a:hover svg {
+.contact-social .social-icon:hover svg {
     stroke: var(--primary);
 }
 
